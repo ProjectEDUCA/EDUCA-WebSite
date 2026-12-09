@@ -65,6 +65,18 @@
             "target": "N/A",
             "result": "N/A",
             "photo": "../assets/events/thanksgiving.jpeg"
+        },
+        {
+            "id": 7,
+            "name": "Bake Sale de Natal",
+            "date": "2026-12-07",
+            "time": "15:30-17:00",
+            "location": "São Paulo, BR",
+            "description": "Divulgando nossas mensagens de EDUCA e arrecadando fundos por meio de uma venda de doces com temática natalina.",
+            "target": "N/A",
+            "result": "N/A",
+            "photo": "../assets/events/christmasBakeSale.jpeg"
+
         }
     ]
 }

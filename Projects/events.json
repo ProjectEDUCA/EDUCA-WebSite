@@ -65,6 +65,18 @@
             "target": "N/A",
             "result": "N/A",
             "photo": "../assets/events/thanksgiving.jpeg"
+        },
+        {
+            "id": 7,
+            "name": "Christmas Bake Sale",
+            "date": "2026-12-07",
+            "time": "15:30-17:00",
+            "location": "São Paulo, BR",
+            "description": "Spreading our words of EDUCA and raising funds through Christmas themed bake sale.",
+            "target": "N/A",
+            "result": "N/A",
+            "photo": "../assets/events/christmasBakeSale.jpeg"
+
         }
     ]
 }

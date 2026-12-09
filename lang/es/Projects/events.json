@@ -65,6 +65,18 @@
             "target": "N/A",
             "result": "N/A",
             "photo": "../assets/events/thanksgiving.jpeg"
+        },
+        {
+            "id": 7,
+            "name": "Bake Sale Navideña",
+            "date": "2026-12-07",
+            "time": "15:30-17:00",
+            "location": "São Paulo, BR",
+            "description": "Difundir nuestro mensaje de EDUCA y recaudar fondos mediante una venta de productos horneados con temática navideña.",
+            "target": "N/A",
+            "result": "N/A",
+            "photo": "../assets/events/christmasBakeSale.jpeg"
+
         }
     ]
 }
